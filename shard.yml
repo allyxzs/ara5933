@@ -1,0 +1,10 @@
+name: ara5933
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fairs & Selling the Harvest Guide — Guide to packing and transporting the produce (ARA 5933, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5933:
+    main: src/main.cr
